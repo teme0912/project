@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temesgen Godebo | Full-Stack Software Developer</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #dbe2ea;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(160deg, #f8fafc 0%, #ecfeff 100%);
+      color: var(--text);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.5;
+      padding: 28px;
+    }
+
+    .cv {
+      max-width: 980px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    .header {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 24px;
+      padding: 28px;
+      background: linear-gradient(135deg, #ecfeff 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 3px solid #fff;
+      box-shadow: 0 8px 24px rgba(2, 132, 199, 0.16);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      letter-spacing: 0.2px;
+    }
+
+    .role {
+      margin-top: 6px;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .contact {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .contact a {
+      color: #0c4a6e;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .main {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 0;
+    }
+
+    .left,
+    .right {
+      padding: 26px 28px;
+    }
+
+    .right {
+      background: #f8fafc;
+      border-left: 1px solid var(--line);
+    }
+
+    h2 {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin: 0 0 12px;
+      color: #0f172a;
+    }
+
+    .section {
+      margin-bottom: 24px;
+    }
+
+    p {
+      margin: 0;
+      color: #1e293b;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .item {
+      margin-bottom: 14px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-title {
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+
+    .item-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 7px;
+      color: #1e293b;
+      font-size: 14px;
+    }
+
+    .tag-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: #134e4a;
+      border: 1px solid #99f6e4;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #64748b;
+    }
+
+    .print-btn {
+      display: inline-block;
+      margin: 20px auto 0;
+      background: #0f766e;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 860px) {
+      body {
+        padding: 14px;
+      }
+
+      .header {
+        grid-template-columns: 1fr;
+      }
+
+      .main {
+        grid-template-columns: 1fr;
+      }
+
+      .right {
+        border-left: none;
+        border-top: 1px solid var(--line);
+      }
+
+      .contact {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #fff;
+      }
+
+      .cv {
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .print-btn,
+      .note {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv">
+    <header class="header">
+      <div>
+        <img class="photo" src="/photo_2026-03-18_10-39-08.jpg" alt="Temesgen Godebo" />
+      </div>
+      <div>
+        <h1>Temesgen Godebo</h1>
+        <div class="role">Full-Stack Software Developer</div>
+        <p class="muted" style="margin-top: 10px;">
+          I build secure, performant web applications from frontend to backend with a strong focus on clean architecture, maintainability, and user-centered product quality.
+        </p>
+        <div class="contact">
+          <div>Email: <a href="mailto:temesgengodebo19@gmail.com">temesgengodebo19@gmail.com</a></div>
+          <div>Location: Addis Ababa, Ethiopia</div>
+          <div>LinkedIn: <a href="https://www.linkedin.com/in/temesgen-godebo/" target="_blank" rel="noopener noreferrer">linkedin.com/in/temesgen-godebo</a></div>
+          <div>GitHub: Portfolio projects available on request</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="left">
+        <div class="section">
+          <h2>Professional Summary</h2>
+          <p>
+            Full-stack developer experienced in designing and delivering modern web products with Next.js, React, TypeScript, Node.js, and Prisma. Skilled at building responsive UIs, reliable APIs, and scalable data models. Strong in turning business goals into practical technical solutions and shipping features with high code quality.
+          </p>
+        </div>
+
+        <div class="section">
+          <h2>Selected Projects</h2>
+
+          <div class="item">
+            <div class="item-title">E-Commerce Platform</div>
+            <div class="item-sub">Full-Stack Web Application</div>
+            <ul>
+              <li>Built a complete online store architecture with product browsing, checkout flow, and backend integration.</li>
+              <li>Focused on performance, modular component structure, and maintainable code organization.</li>
+              <li>Core stack: Next.js, Prisma, Tailwind CSS.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-title">AI Chat Application</div>
+            <div class="item-sub">Interactive Product Feature</div>
+            <ul>
+              <li>Developed an AI-assisted chat interface integrated into a modern frontend workflow.</li>
+              <li>Designed reusable UI patterns and conversational interaction flow for better user experience.</li>
+              <li>Core stack: React, API route integration, real-time chat architecture concepts.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-title">Modern Portfolio Website</div>
+            <div class="item-sub">Personal Branding Platform</div>
+            <ul>
+              <li>Created a high-quality portfolio with motion-driven UI and structured content sections.</li>
+              <li>Implemented responsive design, smooth section navigation, contact form, and CV workflow.</li>
+              <li>Core stack: Next.js App Router, TypeScript, Framer Motion, Tailwind CSS.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right">
+        <div class="section">
+          <h2>Core Skills</h2>
+          <div class="tag-grid">
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Prisma</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">SQL Databases</span>
+            <span class="tag">Git</span>
+            <span class="tag">UI/UX</span>
+            <span class="tag">Performance Optimization</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>What I Deliver</h2>
+          <ul>
+            <li>Clean, scalable full-stack architecture.</li>
+            <li>Responsive and accessible user interfaces.</li>
+            <li>Reliable backend services and API endpoints.</li>
+            <li>Production-ready code with maintainable structure.</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Working Style</h2>
+          <ul>
+            <li>Clear communication and iterative delivery.</li>
+            <li>Strong ownership from planning to deployment.</li>
+            <li>Attention to both technical quality and business impact.</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div style="text-align: center;">
+    <a href="javascript:window.print()" class="print-btn">Print / Save as PDF</a>
+    <div class="note">Tip: Open browser print dialog and choose "Save as PDF" for a downloadable PDF version.</div>
+  </div>
+</body>
+</html>
